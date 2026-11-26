@@ -1,0 +1,14 @@
+{
+  "name": "whoop-webhook-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Relays verified WHOOP webhooks to a Grok Bot routine webhook.",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  }
+}
